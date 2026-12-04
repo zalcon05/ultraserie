@@ -1,5 +1,5 @@
 
-module DISTANCIAV (
+module tt_um_DISTANCIAV (
     input wire CLK,
     input wire RST,
     input wire ECO,
