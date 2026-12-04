@@ -5,7 +5,7 @@
 
 `default_nettype none
 
-module tt_um_DISTANCIAV (
+module tt_um_example (
     input wire CLK,
     input wire RST,
     input wire ECO,
