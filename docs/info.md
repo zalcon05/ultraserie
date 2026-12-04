@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Este circuito implementa el control de un sensor ultrasonico y da el resultado via puerto serie a 9600bps
 
 ## How to test
 
-Explain how to use your project
+Se debe conectar el disparo y el eco en el sensor SFR04 y la salida monitorearla con un receptro serial
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Oscilador de 50Mhz, sensor SFR04 y monitor serial.
